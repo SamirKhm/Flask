@@ -1,0 +1,73 @@
+{% extends "base.html" %}
+{%block content %}
+<h1>Welcome to Our Website</h1>
+
+{%endblock%}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+{#
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hello World</title>
+</head>
+<body>
+<p> Welcome to our website </p>
+{%if is_Logged_in %}
+  <p>You are logged in!</p>
+{% else %}
+  <p>Please log in to access more features.</p>
+{% endif %}
+<ol>
+{%for n in names%}
+
+  <li>{{loop.index}}{{n}}</li>
+
+{%endfor%}
+</ol>
+
+{%for key,value in student.items()%}
+<p>{{key}}: {{value}}</p>
+{%endfor%}
+
+
+<nav>
+    Home | About | Contact
+</nav>
+<footer>Copyright © 2023 Your Company. All rights reserved.</footer>
+
+
+
+
+
+   <h1>Hello, {{name | upper}} , I am from {{location | lower}}</h1>
+  <p>Welcome to our website</p>
+<p>{{10+20}}</p>
+  <p>{{x+y}}</p>
+
+  <p>Courses are {{courses | join(", ")}} , and total are {{courses | length}}</p>
+    {#<p>Jinja Comment</p>
+  
+
+</body>
+</html>
+#}
